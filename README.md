@@ -1,19 +1,13 @@
-<<<<<<< HEAD
-# Welcome to your Lovable project
+
+# Welcome to your CHAUD ECOMMERCE project
 
 ## Project info
 
-**URL**: https://lovable.dev/projects/d9bd7210-a2c1-4b08-82c9-154c04dd0819
+**URL**: 
 
 ## How can I edit this code?
 
 There are several ways of editing your application.
-
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/d9bd7210-a2c1-4b08-82c9-154c04dd0819) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
 
 **Use your preferred IDE**
 
@@ -63,15 +57,15 @@ This project is built with:
 
 ## How can I deploy this project?
 
-Simply open [Lovable](https://lovable.dev/projects/d9bd7210-a2c1-4b08-82c9-154c04dd0819) and click on Share -> Publish.
+Simply open []() .
 
-## Can I connect a custom domain to my Lovable project?
+## Can I connect a custom domain to myproject?
 
 Yes, you can!
 
 To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Read more here: [Setting up a custom domain]()
 =======
 # CHAUD-ECOMMERCE
->>>>>>> db37002f9b06da0b431f33e2209d091339b1e797
+
